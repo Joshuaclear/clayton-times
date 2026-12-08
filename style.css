@@ -1,22 +1,69 @@
-/* The Clayton Times — simple newspaper style, mobile-friendly. */
+/* The Clayton Times — newspaper style. Desktop: multi-column front page.
+   Mobile: single column. Serif throughout, no external fonts or scripts. */
 * { box-sizing: border-box; }
-body { margin: 0; font-family: Georgia, "Times New Roman", serif; color: #1a1a1a; background: #fdfcf8; line-height: 1.6; }
-header.masthead { text-align: center; border-bottom: 3px double #1a1a1a; padding: 1.5rem 1rem 1rem; max-width: 760px; margin: 0 auto; }
-header.masthead h1 { font-size: 2.4rem; margin: 0; letter-spacing: 0.02em; }
-header.masthead p.tagline { font-style: italic; color: #555; margin: 0.3rem 0 0; }
-nav { text-align: center; padding: 0.5rem; font-family: Arial, Helvetica, sans-serif; font-size: 0.9rem; }
-nav a { color: #1a5fb4; margin: 0 0.6rem; }
-main { max-width: 760px; margin: 0 auto; padding: 1rem 1.2rem 2rem; }
-h2 { font-size: 1.35rem; border-bottom: 1px solid #ccc; padding-bottom: 0.3rem; }
-article h3 { font-size: 1.2rem; margin: 1.4rem 0 0.3rem; }
-article p { margin: 0.3rem 0; }
-.source { font-family: Arial, Helvetica, sans-serif; font-size: 0.85rem; color: #555; }
+body { margin: 0; font-family: Georgia, "Times New Roman", serif; color: #1a1a1a; background: #fdfcf8; line-height: 1.55; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: #1a5fb4; }
+
+/* --- Masthead --- */
+header.masthead { text-align: center; max-width: 1060px; margin: 0 auto; padding: 1.2rem 1rem 0; }
+header.masthead .kicker { font-family: Arial, Helvetica, sans-serif; font-size: 0.75rem; letter-spacing: 0.25em; text-transform: uppercase; color: #555; margin: 0; }
+header.masthead h1 { font-size: 3.4rem; margin: 0.2rem 0 0; letter-spacing: 0.01em; line-height: 1.05; }
+header.masthead .tagline { font-style: italic; color: #444; margin: 0.4rem 0 0; }
+.dateline { display: flex; justify-content: space-between; gap: 1rem; max-width: 1060px; margin: 0.8rem auto 0; padding: 0.35rem 1rem; border-top: 3px solid #1a1a1a; border-bottom: 1px solid #1a1a1a; font-family: Arial, Helvetica, sans-serif; font-size: 0.85rem; }
+.dateline span + span { text-align: right; }
+figure.hero { max-width: 1060px; margin: 0 auto; padding: 0 1rem; }
+figure.hero img { width: 100%; aspect-ratio: 16/8; object-fit: cover; }
+figcaption, .caption { font-family: Arial, Helvetica, sans-serif; font-size: 0.8rem; color: #555; margin: 0.35rem 0 0; line-height: 1.4; }
+
+nav { text-align: center; padding: 0.6rem; font-family: Arial, Helvetica, sans-serif; font-size: 0.9rem; border-bottom: 3px double #1a1a1a; max-width: 1060px; margin: 0 auto; }
+nav a { margin: 0 0.6rem; }
+
+main { max-width: 1060px; margin: 0 auto; padding: 1rem 1rem 2rem; }
+h2 { font-size: 1.4rem; border-bottom: 2px solid #1a1a1a; padding-bottom: 0.3rem; margin: 1.6rem 0 1rem; }
+h2:first-child { margin-top: 0.5rem; }
+
+/* --- Lead story --- */
+.lead { border-bottom: 1px solid #999; padding-bottom: 1.2rem; margin-bottom: 1.2rem; }
+.lead h2 { border: none; font-size: 2.1rem; line-height: 1.15; margin: 0 0 0.6rem; }
+.lead h2 a { color: #1a1a1a; text-decoration: none; }
+.lead .dek { font-size: 1.1rem; font-style: italic; color: #333; margin: 0 0 0.8rem; }
+.lead figure img { width: 100%; aspect-ratio: 16/8; object-fit: cover; }
+.lead p.body { font-size: 1.05rem; }
+.lead p.body::first-letter { font-size: 2.6rem; line-height: 1; float: left; padding: 0.1rem 0.4rem 0 0; font-weight: bold; }
+
+/* --- Story grid --- */
+.stories { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem 1.6rem; }
+article.story { border-top: 3px solid #1a1a1a; padding-top: 0.6rem; }
+article.story .section-label { font-family: Arial, Helvetica, sans-serif; font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: #8a1f1f; margin: 0 0 0.3rem; font-weight: bold; }
+article.story h3 { font-size: 1.25rem; line-height: 1.25; margin: 0 0 0.5rem; }
+article.story figure { margin: 0 0 0.6rem; }
+article.story figure img { width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+article.story p { margin: 0.35rem 0; }
+article.story p.lede { font-weight: bold; }
+.source { font-family: Arial, Helvetica, sans-serif; font-size: 0.82rem; color: #555; }
 .source a { color: #1a5fb4; }
-footer.disclosure { max-width: 760px; margin: 0 auto; padding: 1rem 1.2rem 2rem; border-top: 3px double #1a1a1a; font-family: Arial, Helvetica, sans-serif; font-size: 0.85rem; color: #555; }
+
+/* --- Front-page headline list --- */
+ul.headlines { list-style: none; padding: 0; margin: 0; }
+ul.headlines li { padding: 0.7rem 0; border-bottom: 1px solid #ddd; font-size: 1.05rem; }
+ul.headlines li .section-label { font-family: Arial, Helvetica, sans-serif; font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: #8a1f1f; font-weight: bold; display: block; }
 ul.archive { list-style: none; padding: 0; }
 ul.archive li { padding: 0.4rem 0; border-bottom: 1px solid #eee; }
-a { color: #1a5fb4; }
+
+footer.disclosure { max-width: 1060px; margin: 0 auto; padding: 1rem 1rem 2rem; border-top: 3px double #1a1a1a; font-family: Arial, Helvetica, sans-serif; font-size: 0.85rem; color: #555; }
+
+@media (max-width: 860px) {
+  .stories { grid-template-columns: repeat(2, 1fr); }
+  header.masthead h1 { font-size: 2.5rem; }
+  .lead h2 { font-size: 1.7rem; }
+}
 @media (max-width: 560px) {
-  header.masthead h1 { font-size: 1.8rem; }
+  .stories { grid-template-columns: 1fr; }
+  header.masthead h1 { font-size: 1.9rem; }
+  .lead h2 { font-size: 1.45rem; }
+  .dateline { flex-direction: column; gap: 0; }
+  .dateline span + span { text-align: left; }
   main { padding: 0.8rem; }
+  figure.hero img, .lead figure img { aspect-ratio: 16/10; }
 }
