@@ -16,6 +16,9 @@ No photo is used for obituaries.
 | winter-blue-ridge.jpg | Snow-dusted road through the Blue Ridge in winter | https://blueridgecountry.com/features/winter-wonders-a-photo-essay/ | Illustration: a snow-dusted road through the Blue Ridge in winter. Photo: Blue Ridge Country |
 | church-country.jpg | Small white country church with a steeple, no people | https://pbase.com/sleddog/rural | Illustration: a small country church — not St. James Episcopal Church. Photo: Dennis Hoyne / PBase |
 
+| lead-sec-title.svg | SEC Championship score diagram (Georgia 34, Texas 17) | Made by The Clayton Times from the Dec 10 edition's verified score | Diagram: The Clayton Times |
+| festival-trees.svg | Festival of Trees numbers diagram (40 trees, 30-plus artisans) | Made by The Clayton Times from the Dec 10 edition's verified numbers | Diagram: The Clayton Times |
+
 Stories with no photo: the school board item (no safe photo of a school
 building was found — the candidates were licensed stock or weak provenance,
 so it stays text-only) and the obituary (never gets a photo, by rule).
