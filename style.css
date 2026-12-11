@@ -75,3 +75,10 @@ footer.disclosure { max-width: 1060px; margin: 0 auto; padding: 1rem 1rem 2rem; 
   main { padding: 0.8rem; }
   figure.hero img, .lead figure img { aspect-ratio: 16/10; }
 }
+
+/* --- Homepage story/section imagery (2026-12-11: never text-only) --- */
+figure.section-photo { margin: 0 0 1rem; }
+figure.section-photo img { width: 100%; aspect-ratio: 16/7; object-fit: cover; }
+figure.lead-photo { margin: 0 0 1rem; }
+figure.lead-photo img { width: 100%; aspect-ratio: 2/1; object-fit: contain; background: #1a1a1a; }
+@media (max-width: 560px) { figure.section-photo img { aspect-ratio: 16/10; } }
