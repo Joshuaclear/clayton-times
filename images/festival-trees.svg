@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" role="img" aria-label="Rabun Festival of Trees by the numbers: 40 trees, more than 30 artisans">
+<rect width="960" height="480" fill="#14351f"/>
+<g fill="#1f5c33"><path d="M480 40 L560 180 H520 L590 300 H545 L620 430 H340 L415 300 H370 L440 180 H400 Z"/></g>
+<g><circle cx="480" cy="40" r="14" fill="#e8c766"/><circle cx="455" cy="170" r="10" fill="#c0392b"/><circle cx="515" cy="230" r="10" fill="#e8c766"/><circle cx="440" cy="300" r="10" fill="#e8c766"/><circle cx="535" cy="350" r="10" fill="#c0392b"/><circle cx="480" cy="400" r="10" fill="#fdfcf8"/></g>
+<text x="170" y="210" text-anchor="middle" font-family="Georgia,serif" font-size="110" font-weight="bold" fill="#fdfcf8">40</text>
+<text x="170" y="265" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="28" letter-spacing="4" fill="#d8c9a3">TREES</text>
+<text x="790" y="210" text-anchor="middle" font-family="Georgia,serif" font-size="110" font-weight="bold" fill="#fdfcf8">30+</text>
+<text x="790" y="265" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="28" letter-spacing="4" fill="#d8c9a3">ARTISANS</text>
+<text x="480" y="470" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#d8c9a3"></text></svg>
