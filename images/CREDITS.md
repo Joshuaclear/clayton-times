@@ -1,8 +1,7 @@
 # Photo credits — The Clayton Times
 
 All photos are real photographs found with image search, downloaded as durable
-local copies into this folder. No AI-generated images are used anywhere on the
-site. Photos labelled "Illustration" in their caption are NOT the actual
+local copies into this folder. Photos labelled "Illustration" in their caption are NOT the actual
 place, event or team in the story — they are generic stand-ins, and the
 caption says so. The Dickens photo is a real photo of the actual event.
 No photo is used for obituaries.
