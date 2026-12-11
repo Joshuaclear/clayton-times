@@ -1,6 +1,6 @@
 # The Clayton Times — GitHub Pages site
 
-A free, AI-assisted local news brief for Clayton and Rabun County, GA.
+A free local news brief for Clayton and Rabun County, GA.
 Published Tuesday, Thursday and Saturday mornings (~6:30am ET).
 
 ## How it works
@@ -18,7 +18,7 @@ Published Tuesday, Thursday and Saturday mornings (~6:30am ET).
    GitHub Pages serves them at `https://Joshuaclear.github.io/clayton-times/`.
 4. The run creates a Facebook draft on The Clayton Times Page
    (page_id 1578475798674069) linking to the edition URL, with the
-   AI-assisted disclosure. Publishing the draft is a human tap / approval.
+   the edition text. Publishing the draft is a human tap / approval.
 
 ## Why GitHub Pages, not Beehiiv
 
@@ -47,4 +47,4 @@ per-run taps, $0 cost.
 
 - `index.html` — latest edition + archive + subscribe note.
 - `editions/YYYY-MM-DD.html` — one file per edition, source links kept.
-- `style.css` — simple newspaper style, mobile-friendly, no AI images.
+- `style.css` — simple newspaper style, mobile-friendly, real photos only.
