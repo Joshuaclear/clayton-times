@@ -22,3 +22,4 @@ No photo is used for obituaries.
 Stories with no photo: the school board item (no safe photo of a school
 building was found — the candidates were licensed stock or weak provenance,
 so it stays text-only) and the obituary (never gets a photo, by rule).
+| moonrise-numbers.svg | Moonrise Distillery numbers diagram (29 products, since 2012) | Made by The Clayton Times from the Dec 12 edition's verified numbers | Diagram: The Clayton Times |
