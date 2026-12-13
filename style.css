@@ -89,3 +89,22 @@ figure.section-photo img { width: 100%; aspect-ratio: 16/7; object-fit: cover; }
 figure.lead-photo { margin: 0 0 1rem; }
 figure.lead-photo img { width: 100%; aspect-ratio: 2/1; object-fit: contain; background: #1a1a1a; }
 @media (max-width: 560px) { figure.section-photo img { aspect-ratio: 16/10; } }
+
+/* --- Mobile rendering fix (2026-12-13, Josh iOS Safari screenshot) ---
+   Sticky nav was centered flex + nowrap + overflow-x:auto, which chops
+   the first/last labels off-screen on phones ("CALENDAR" -> "LENDAR").
+   Nav now wraps to multiple lines; nothing may overflow horizontally. */
+html, body { overflow-x: clip; max-width: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: anywhere; }
+img, video, iframe, svg { max-width: 100%; }
+table { display: block; max-width: 100%; overflow-x: auto; }
+pre, code { white-space: pre-wrap; overflow-wrap: anywhere; }
+nav.sections { flex-wrap: wrap; white-space: normal; overflow-x: visible; justify-content: center; }
+nav.sections a { white-space: normal; text-align: center; }
+@media (max-width: 560px) {
+  nav.sections { padding: 0.45rem 0.3rem; gap: 0.1rem; }
+  nav.sections a { font-size: 0.78rem; padding: 0.3rem 0.45rem; letter-spacing: 0.02em; }
+  header.masthead .kicker { letter-spacing: 0.14em; }
+  .hero-panel .tokens { letter-spacing: 0.08em; overflow-wrap: anywhere; }
+}
