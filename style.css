@@ -132,3 +132,8 @@ header.masthead.hero-masthead .hero-credit { position: absolute; z-index: 2; rig
   header.masthead.hero-masthead h1 { font-size: 2.25rem; }
   header.masthead.hero-masthead .tagline { font-size: 0.95rem; }
 }
+
+/* No chopped images (2026-12-15 visual check): story/wide frames letterbox instead of cover-cropping album art and photos. */
+article.story figure img { object-fit: contain; background: #111; }
+figure.wide img { object-fit: contain; background: #111; }
+figure.section-photo img { object-fit: contain; background: #111; }
