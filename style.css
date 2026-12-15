@@ -108,3 +108,8 @@ nav.sections a { white-space: normal; text-align: center; }
   header.masthead .kicker { letter-spacing: 0.14em; }
   .hero-panel .tokens { letter-spacing: 0.08em; overflow-wrap: anywhere; }
 }
+
+/* Portrait photos inside lead/story (2026-12-15: Terri Turner author
+   photo chopped on mobile — .lead figure img forced 16/8 cover crop
+   onto a portrait image). Inline-styled figures keep natural ratio. */
+.lead figure[style] img, article.story figure[style] img { aspect-ratio: auto; object-fit: contain; height: auto; }
