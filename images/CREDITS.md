@@ -35,3 +35,10 @@ Use these for Local-section flavor; never a lookalike from elsewhere.
 | black-rock-mountain.jpg | View from Black Rock Mountain State Park | https://commons.wikimedia.org/wiki/File:Black_Rock_Mountain_State_Park_view,_August_2017_1.jpg | The view from Black Rock Mountain State Park. Photo: Thomson200, CC0, via Wikimedia Commons |
 | tallulah-gorge.jpg | Tallulah Gorge State Park | https://commons.wikimedia.org/wiki/File:Tallulah_Gorge_State_Park_-_panoramio.jpg | Tallulah Gorge State Park. Photo: Chanilim714, CC BY-SA 3.0, via Wikimedia Commons |
 | lake-rabun.jpg | Boat parade on Lake Rabun | https://commons.wikimedia.org/wiki/File:Lake_rabun_boat_parade.JPG | A boat parade on Lake Rabun. Photo: Wikimedia Commons, public domain |
+
+## Terri L. Turner spotlight images (Dec 15, 2026)
+| File | Photo | Source | Caption |
+|---|---|---|---|
+| henna-cover.jpg | Cover of Henna The Honeybee Finds Her New Home | Supplied by Terri Turner | Henna The Honeybee Finds Her New Home, by Terri L. Turner, illustrated by Jason Fowler. Image: Terri Turner. |
+| terri-turner-author.jpg | Author Terri L. Turner (910x1267) | Supplied by Terri Turner via Josh, Dec 14 | Local author Terri L. Turner. Photo: Terri Turner. |
+| terri-promo-kalani.jpg | Terri L. Turner holding Kalani The Sea Turtle's Quest for the Sargasso Sea | Supplied by Terri Turner via Josh, Dec 14 | Terri L. Turner with Kalani The Sea Turtle's Quest for the Sargasso Sea. Image: Terri Turner. |
