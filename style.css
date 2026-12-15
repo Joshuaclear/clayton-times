@@ -38,7 +38,7 @@ h2:first-child { margin-top: 0.5rem; }
 .lead .dek { font-size: 1.1rem; font-style: italic; color: #333; margin: 0 0 0.8rem; }
 .lead figure img { width: 100%; aspect-ratio: 16/8; object-fit: cover; }
 .lead p.body { font-size: 1.05rem; }
-.lead p.body::first-letter { font-size: 2.6rem; line-height: 1; float: left; padding: 0.1rem 0.4rem 0 0; font-weight: bold; }
+.lead p.body.dropcap::first-letter { font-size: 2.6rem; line-height: 1; float: left; padding: 0.1rem 0.4rem 0 0; font-weight: bold; }
 
 /* --- Story grid --- */
 .stories { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem 1.6rem; }
