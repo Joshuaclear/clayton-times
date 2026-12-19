@@ -42,3 +42,4 @@ Use these for Local-section flavor; never a lookalike from elsewhere.
 | henna-cover.jpg | Cover of Henna The Honeybee Finds Her New Home | Supplied by Terri Turner | Henna The Honeybee Finds Her New Home, by Terri L. Turner, illustrated by Jason Fowler. Image: Terri Turner. |
 | terri-turner-author.jpg | Author Terri L. Turner (910x1267) | Supplied by Terri Turner via Josh, Dec 14 | Local author Terri L. Turner. Photo: Terri Turner. |
 | terri-promo-kalani.jpg | Terri L. Turner holding Kalani The Sea Turtle's Quest for the Sargasso Sea | Supplied by Terri Turner via Josh, Dec 14 | Terri L. Turner with Kalani The Sea Turtle's Quest for the Sargasso Sea. Image: Terri Turner. |
+| flu-georgia-dec19.svg | Flu in Georgia numbers diagram (93 deaths, 1,700+ hospitalizations since October) | Made by The Clayton Times from the Georgia Department of Public Health Dec. 15, 2026 release | Diagram: The Clayton Times |
