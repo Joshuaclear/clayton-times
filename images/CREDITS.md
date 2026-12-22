@@ -44,3 +44,13 @@ Use these for Local-section flavor; never a lookalike from elsewhere.
 | terri-promo-kalani.jpg | Terri L. Turner holding Kalani The Sea Turtle's Quest for the Sargasso Sea | Supplied by Terri Turner via Josh, Dec 14 | Terri L. Turner with Kalani The Sea Turtle's Quest for the Sargasso Sea. Image: Terri Turner. |
 | flu-georgia-dec19.svg | Flu in Georgia numbers diagram (93 deaths, 1,700+ hospitalizations since October) | Made by The Clayton Times from the Georgia Department of Public Health Dec. 15, 2026 release | Diagram: The Clayton Times |
 - `basketball-hoop-stock-2026-12-19.jpg` — Stock photo: a basketball falls through the hoop. Airman 1st Class Kerelin Molina, U.S. Air Force, public domain (PD US Air Force), via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Basketball_through_hoop.jpg (taken 2009-08-08; illustrates basketball generally, not the Rabun vs. Commerce game).
+
+## December 22, 2026 edition
+- `basketball-hoop-stock-2026-12-22.jpg` — Stock photo: a basketball hoop against a blue sky. Photo: Everyday English, CC BY-SA 4.0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:View_of_basketball_hoop_from_below.jpg
+- `rain-roof-stock-2026-12-22.jpg` — Stock photo: rain falls on a roof. Photo: W.carter, CC0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:Purple_rain_on_roof.jpg
+- `ambulance-lights-stock-2026-12-22.jpg` — Stock photo: emergency lights on an ambulance. Photo: BrokenSphere, CC BY-SA 3.0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:St._Joseph%27s_Ambulance_Service_Ford_E-350_emergency_lights.JPG
+- `legal-gavel-stock-2026-12-22.jpg` — Stock photo: a gavel rests on its sounding block. Photo: Blogtrepreneur, CC BY 2.0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg
+- `rain-street-stock-2026-12-22.jpg` — Stock photo: cars drive on a wet city street in the rain. Photo: Tom Harpel, CC BY 2.0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:Vancouver_BC_rain.jpg
+- `full-moon-stock-2026-12-22.jpg` — Stock photo: the full Moon. Photo: Luc Viatour, CC BY-SA 3.0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:Full_Moon_Luc_Viatour.jpg
+- `candlelight-stock-2026-12-22.jpg` — Stock photo: a candlelight service in a chapel. Photo: Schetm, CC0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:Kramer_Chapel_candlelight_service.jpg
+- `christmas-shop-window-stock-2026-12-22.jpg` — Stock photo: Santa figures in a Christmas shop window. Photo: Arto Alanenpää, CC BY-SA 4.0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:Christmas-shop-window.jpg
