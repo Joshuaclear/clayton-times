@@ -72,3 +72,10 @@ Use these for Local-section flavor; never a lookalike from elsewhere.
 - `basketball-hoop-stock-2026-12-26.jpg` — Stock photo: a basketball hoop at an outdoor court. Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:Basketball_Hoop_(45655562422).jpg
 - `rain-glass-stock-2026-12-26.jpg` — Stock photo: rain on glass. Photo: Tomascastelazo, CC BY-SA 4.0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:Rain_on_glass_from_below.jpg
 - `highway-traffic-stock-2026-12-26.jpg` — Stock photo: heavy highway traffic at rush hour. Photo: National Archives, public domain, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:Photograph_of_Shirley_Highway_During_Evening_Rush_Hour_Traffic_-_NARA_-_546644.jpg
+
+## December 29, 2026 edition
+- `basketball-gym-stock-2026-12-29.jpg` — Stock photo: a basketball on a court in a gym. Photo: franchise opportunities, CC BY-SA 2.0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:Basketball_on_a_court_in_a_gym_%2834294599150%29.jpg
+- `winter-forest-stock-2026-12-29.jpg` — Stock photo: snow-covered trees in a mountain forest on a sunny winter morning. Photo: AS Photography, CC BY 4.0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:Mountain_forest_on_a_sunny_winter_day_%2855017717379%29.jpg
+- `icy-road-stock-2026-12-29.jpg` — Stock photo: frost and ice covering a road and roadside trees. Photo: 01x07x2022000, CC0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:N%C3%A1mraza_na_Teplicku.jpg
+- `night-traffic-stock-2026-12-29.jpg` — Stock photo: night traffic in long exposure. Photo: Marian Beck, CC0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:Munich_traffic_%28Unsplash%29.jpg
+- `winter-sunrise-stock-2026-12-29.jpg` — Stock photo: a pink winter sunrise over snow-covered mountains. Photo: Vitalii Bashkatov, CC BY-SA 4.0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:%D0%A0%D0%BE%D0%B6%D0%B5%D0%B2%D0%B8%D0%B9_%D1%80%D0%B0%D0%BD%D0%BE%D0%BA_%D0%B2_%D2%90%D0%BE%D1%80%D2%91%D0%B0%D0%BD%D0%B0%D1%85.jpg
