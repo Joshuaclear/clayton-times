@@ -79,3 +79,11 @@ Use these for Local-section flavor; never a lookalike from elsewhere.
 - `snowy-road-stock-2026-12-29.jpg` — Stock photo: cars driving on a snow-covered road at a traffic light. Photo: Tony Webster, CC BY 3.0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:Snow_Storm_Minneapolis_Hiawatha_Avenue_DSCF6970.jpg
 - `night-traffic-stock-2026-12-29.jpg` — Stock photo: night traffic in long exposure. Photo: Marian Beck, CC0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:Munich_traffic_%28Unsplash%29.jpg
 - `winter-sunrise-stock-2026-12-29.jpg` — Stock photo: a pink winter sunrise over snow-covered mountains. Photo: Vitalii Bashkatov, CC BY-SA 4.0, via Wikimedia Commons Source: https://commons.wikimedia.org/wiki/File:%D0%A0%D0%BE%D0%B6%D0%B5%D0%B2%D0%B8%D0%B9_%D1%80%D0%B0%D0%BD%D0%BE%D0%BA_%D0%B2_%D2%90%D0%BE%D1%80%D2%91%D0%B0%D0%BD%D0%B0%D1%85.jpg
+
+## December 31, 2026 edition
+- `basketball-trophy-stock-2026-12-31.jpg` — Stock photo: a basketball championship trophy. Photo: MB-one, CC BY-SA 3.0, via Wikimedia Commons. Source: https://commons.wikimedia.org/wiki/File:CIS_mens_basketball_trophy_2013.jpg
+- `library-bookshelf-stock-2026-12-31.jpg` — Stock photo: library books on a short shelf. Photo: Mshuang2, CC0, via Wikimedia Commons. Source: https://commons.wikimedia.org/wiki/File:Library_bookshelf.jpg
+- `gas-pump-stock-2026-12-31.jpg` — Stock photo: the counter display on a gasoline pump after a fill-up. Photo: AVM, CC0, via Wikimedia Commons. Source: https://commons.wikimedia.org/wiki/File:Gasoline_purchase_in_a_PDVSA_station_pump_(Venezuela).jpg
+- `nye-fireworks-stock-2026-12-31.jpg` — Stock photo: New Year's Eve fireworks over a bay. Photo: Fisher Chia, CC BY 2.0, via Wikimedia Commons. Source: https://commons.wikimedia.org/wiki/File:DSC_4864_2012_New_Year_Fireworks.jpg
+- `winter-lake-village-stock-2026-12-31.jpg` — Stock photo: a village beside a mountain lake in winter. Photo: Simon Matzinger, CC0, via Wikimedia Commons. Source: https://commons.wikimedia.org/wiki/File:Winter_approaching._(Unsplash).jpg
+- `frozen-lake-stock-2026-12-31.jpg` — Stock photo: a frozen mountain lake in winter. Photo: kuhnmi, CC BY 2.0, via Wikimedia Commons. Source: https://commons.wikimedia.org/wiki/File:Alps_of_Switzerland_Winter_Landscape_(25119275656).jpg
